@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta.title">El Patio | Live Acoustic Band for Events in Costa Rica</title>
+    <meta name="description" data-i18n="meta.description" content="Professional acoustic music trio in Costa Rica. Guitar, Peruvian cajón and vocals for weddings, restaurants, hotels and corporate events.">
+    <meta name="keywords" content="live music band Costa Rica, acoustic music, wedding entertainment, restaurant music, corporate events, Guanacaste">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://elpatio.cr">
+    <meta property="og:title" content="El Patio | Professional Acoustic Band in Costa Rica">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CR">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=1200&q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="El Patio | Professional Acoustic Band in Costa Rica">
+    <meta name="twitter:description" content="Professional acoustic music trio in Costa Rica for weddings, restaurants, hotels and corporate events.">
+    <meta name="theme-color" content="#a67c00">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+    <link rel="alternate" hreflang="es" href="https://elpatio.cr/?lang=es">
+    <link rel="alternate" hreflang="en" href="https://elpatio.cr/?lang=en">
+    <link rel="alternate" hreflang="fr" href="https://elpatio.cr/?lang=fr">
+    <link rel="alternate" hreflang="x-default" href="https://elpatio.cr/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #fafaf9;
+            --bg-secondary: #f4f2ef;
+            --bg-card: #ffffff;
+            --text-primary: #1a1a18;
+            --text-secondary: #5c5c58;
+            --text-muted: #9a9a96;
+            --accent: #a67c00;
+            --accent-light: #f5ecd4;
+            --border: rgba(0, 0, 0, 0.06);
+            --border-strong: rgba(0, 0, 0, 0.1);
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.08);
+            --shadow-xl: 0 30px 80px rgba(0, 0, 0, 0.1);
+            --gold: #c9a227;
+        }
+        [data-theme="dark"] {
+            --bg-primary: #0d0d0b;
+            --bg-secondary: #151513;
+            --bg-card: #1a1a17;
+            --text-primary: #f0f0ec;
+            --text-secondary: #b0b0a8;
+            --text-muted: #707068;
+            --accent: #d4a84b;
+            --accent-light: rgba(212, 168, 75, 0.12);
+            --border: rgba(255, 255, 255, 0.06);
+            --border-strong: rgba(255, 255, 255, 0.1);
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.4);
+            --shadow-xl: 0 30px 80px rgba(0, 0, 0, 0.5);
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            transition: background 0.4s ease, color 0.3s ease;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        .container { max-width: 1240px; margin: 0 auto; padding: 0 2rem; }
+        
+        /* Controls - Desktop Only */
+        .controls {
+            position: fixed;
+            top: 0;
+            right: 0;
+            z-index: 1002;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 1.5rem;
+        }
+        @media (max-width: 768px) {
+            .controls { display: none; }
+        }
+        .lang-switcher {
+            display: flex;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .lang-btn {
+            padding: 0.6rem 1rem;
+            border: none;
+            background: transparent;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: inherit;
+        }
+        .lang-btn:hover { color: var(--text-primary); }
+        .lang-btn.active { background: var(--text-primary); color: var(--bg-primary); }
+        .theme-toggle {
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: var(--bg-card);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+        .theme-toggle:hover { border-color: var(--text-muted); }
+        .theme-toggle svg {
+            width: 18px;
+            height: 18px;
+            stroke: var(--text-primary);
+            fill: none;
+            stroke-width: 2;
+        }
+        .sun-icon { display: block; }
+        .moon-icon { display: none; }
+        [data-theme="dark"] .sun-icon { display: none; }
+        [data-theme="dark"] .moon-icon { display: block; }
+        
+        /* Mobile Controls */
+        .nav-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .lang-switcher-mobile {
+            display: none;
+        }
+        .lang-btn-sm {
+            padding: 0.4rem 0.6rem;
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: inherit;
+            border-radius: 4px;
+        }
+        .lang-btn-sm:hover { background: var(--bg-secondary); }
+        .lang-btn-sm.active { background: var(--accent); color: white; }
+        .theme-toggle-sm {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: var(--bg-card);
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+        .theme-toggle-sm svg {
+            width: 16px;
+            height: 16px;
+            stroke: var(--text-secondary);
+            fill: none;
+            stroke-width: 2;
+        }
+        .sun-icon-sm { display: block; }
+        .moon-icon-sm { display: none; }
+        [data-theme="dark"] .sun-icon-sm { display: none; }
+        [data-theme="dark"] .moon-icon-sm { display: block; }
+        @media (max-width: 768px) {
+            .nav-actions { gap: 0.25rem; }
+            .theme-toggle-sm { display: flex; }
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1.5rem 0;
+            transition: all 0.3s ease;
+        }
+        @media (min-width: 769px) {
+            nav .container { padding-right: 200px; }
+        }
+        nav.scrolled {
+            background: rgba(250, 250, 249, 0.9);
+            backdrop-filter: blur(20px);
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+        [data-theme="dark"] nav.scrolled { background: rgba(13, 13, 11, 0.9); }
+        nav .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .logo-mark {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, #a67c00, #c9a227);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1rem;
+        }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .nav-links a:hover, .nav-links a.active { color: var(--text-primary); }
+        .nav-cta {
+            background: var(--text-primary) !important;
+            color: var(--bg-primary) !important;
+            padding: 0.7rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600 !important;
+        }
+        .menu-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
+        .menu-toggle span {
+            width: 22px;
+            height: 2px;
+            background: var(--text-primary);
+            border-radius: 1px;
+            transition: all 0.3s ease;
+        }
+        
+        /* Hero */
+        .hero { min-height: 100vh; display: flex; align-items: center; padding: 10rem 0 5rem; }
+        .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .hero-content { position: relative; z-index: 2; }
+        .hero-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+        .hero-label::before { content: ''; width: 24px; height: 2px; background: var(--accent); }
+        .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1.5rem; letter-spacing: -1px; }
+        .hero-text {
+            font-size: 1.15rem;
+            color: var(--text-secondary);
+            max-width: 520px;
+            margin-bottom: 2.5rem;
+            line-height: 1.7;
+        }
+        .hero-buttons { display: flex; gap: 1rem; }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-content > * { animation: fadeInUp 0.6s ease backwards; }
+        .hero-content > *:nth-child(2) { animation-delay: 0.1s; }
+        .hero-content > *:nth-child(3) { animation-delay: 0.2s; }
+        .hero-content > *:nth-child(4) { animation-delay: 0.3s; }
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.2s ease;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+        .btn-primary { background: var(--text-primary); color: var(--bg-primary); }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+        .btn-outline { background: transparent; color: var(--text-primary); border: 1px solid var(--border-strong); }
+        .btn-outline:hover { background: var(--bg-secondary); border-color: var(--text-muted); }
+        .hero-image { border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-xl); position: relative; }
+        .hero-image img { width: 100%; height: 500px; object-fit: cover; }
+        .hero-badge {
+            position: absolute;
+            bottom: -1.5rem;
+            left: 2rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 1.25rem 1.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .hero-badge-icon {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, #a67c00, #c9a227);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+        .hero-badge-text strong { display: block; font-size: 1.25rem; font-weight: 700; color: var(--text-primary); }
+        .hero-badge-text span { font-size: 0.8rem; color: var(--text-muted); }
+        
+        /* Sections */
+        section { padding: 7rem 0; }
+        .section-header { text-align: center; max-width: 600px; margin: 0 auto 4rem; }
+        .section-label {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        .section-title { font-size: clamp(2rem, 4vw, 2.75rem); margin-bottom: 1rem; letter-spacing: -0.5px; }
+        .section-subtitle { color: var(--text-secondary); font-size: 1.05rem; }
+        
+        /* Team */
+        #equipo { background: var(--bg-secondary); }
+        .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+        .team-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+        .team-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); border-color: transparent; }
+        .team-image { position: relative; height: 320px; overflow: hidden; }
+        .team-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .team-card:hover .team-image img { transform: scale(1.05); }
+        .team-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 60%);
+        }
+        .team-info { position: absolute; bottom: 0; left: 0; right: 0; padding: 1.5rem; color: white; }
+        .team-name { font-size: 1.4rem; margin-bottom: 0.25rem; }
+        .team-role { font-size: 0.85rem; opacity: 0.9; font-weight: 500; }
+        .team-bio { padding: 1.5rem; }
+        .team-bio p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; }
+        
+        /* Sound */
+        .sound-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 5rem; align-items: center; }
+        .sound-features { display: grid; gap: 1.25rem; }
+        .sound-header { text-align: left; margin-bottom: 2rem; }
+        .sound-header .section-header { text-align: left; margin: 0; }
+        .sound-feature {
+            display: flex;
+            gap: 1.25rem;
+            padding: 1.5rem;
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+        .sound-feature:hover { background: var(--bg-card); border-color: var(--border); box-shadow: var(--shadow); }
+        .sound-icon {
+            width: 52px;
+            height: 52px;
+            background: linear-gradient(135deg, #a67c00, #c9a227);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+        .sound-feature h4 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+        .sound-feature p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5; }
+        .sound-image { border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-xl); }
+        .sound-image img { width: 100%; height: 480px; object-fit: cover; }
+        
+        /* Services */
+        #servicios { background: var(--bg-secondary); }
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .service-card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+        .service-card:hover { border-color: var(--accent); box-shadow: var(--shadow-lg); }
+        .service-icon { font-size: 2rem; margin-bottom: 1rem; }
+        .service-card h3 { font-size: 1.15rem; margin-bottom: 0.75rem; }
+        .service-card p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; }
+        
+        /* Gallery */
+        #galeria { background: var(--bg-primary); }
+        .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+        .gallery-item { border-radius: 12px; overflow: hidden; aspect-ratio: 1; cursor: pointer; }
+        .gallery-item:first-child { grid-column: span 2; grid-row: span 2; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+        .gallery-item:hover img { transform: scale(1.08); }
+        
+        /* Testimonials */
+        #testimonios { background: var(--bg-secondary); }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+        .testimonial-card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            position: relative;
+        }
+        .testimonial-card::before {
+            content: '"';
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: var(--accent);
+            opacity: 0.2;
+            position: absolute;
+            top: 1rem;
+            left: 1.5rem;
+            line-height: 1;
+        }
+        .testimonial-text {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 2;
+        }
+        .testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+        .testimonial-avatar {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, #a67c00, #c9a227);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+        .testimonial-name { font-weight: 600; font-size: 0.95rem; }
+        .testimonial-role { font-size: 0.8rem; color: var(--text-muted); }
+        
+        /* CTA */
+        .cta-section { background: var(--text-primary); padding: 5rem 0; text-align: center; }
+        .cta-section h2 { color: var(--bg-primary); font-size: clamp(1.75rem, 3vw, 2.25rem); margin-bottom: 1rem; }
+        .cta-section p { color: rgba(250, 250, 249, 0.7); font-size: 1.05rem; max-width: 480px; margin: 0 auto 2rem; }
+        .cta-section .btn-primary { background: var(--gold); color: var(--text-primary); }
+        .cta-section .btn-primary:hover { background: #e8d48b; }
+        
+        /* Contact */
+        #contacto { background: var(--bg-primary); }
+        .contact-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 4rem; }
+        .contact-form { background: var(--bg-card); padding: 2.5rem; border-radius: 16px; border: 1px solid var(--border); }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .form-group { margin-bottom: 1.25rem; }
+        .form-group label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-secondary); }
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: all 0.2s ease;
+        }
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px var(--accent-light);
+        }
+        .form-group select option { background: var(--bg-card); }
+        .form-group textarea { resize: vertical; min-height: 100px; }
+        .contact-info { display: flex; flex-direction: column; gap: 1rem; }
+        .info-card {
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+            transition: all 0.2s ease;
+        }
+        .info-card:hover { border-color: var(--accent); transform: translateX(4px); }
+        .info-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--accent-light);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+        .info-card h4 { font-size: 0.95rem; margin-bottom: 0.25rem; font-family: 'Outfit', sans-serif; font-weight: 600; }
+        .info-card p, .info-card a { color: var(--text-secondary); font-size: 0.9rem; text-decoration: none; transition: color 0.2s ease; }
+        .info-card a:hover { color: var(--accent); }
+        
+        /* Footer */
+        footer { background: var(--bg-secondary); padding: 4rem 0 2rem; border-top: 1px solid var(--border); }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid var(--border); }
+        .footer-brand .logo { margin-bottom: 1rem; }
+        .footer-brand p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; max-width: 300px; }
+        .footer-links h4 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.25rem;
+            color: var(--text-primary);
+        }
+        .footer-links ul { list-style: none; }
+        .footer-links li { margin-bottom: 0.75rem; }
+        .footer-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.9rem; transition: color 0.2s ease; }
+        .footer-links a:hover { color: var(--accent); }
+        .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 2rem; color: var(--text-muted); font-size: 0.85rem; }
+        .social-links { display: flex; gap: 0.5rem; }
+        .social-links a {
+            width: 38px;
+            height: 38px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.2s ease;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        .social-links a:hover { border-color: var(--accent); color: var(--accent); }
+        
+        /* Animations */
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-grid, .sound-grid, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+            .sound-image { order: -1; }
+            .team-grid, .testimonials-grid { grid-template-columns: 1fr; }
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            .nav-header { padding: 0; }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--bg-card);
+                flex-direction: column;
+                padding: 1rem;
+                gap: 0.5rem;
+                border-top: 1px solid var(--border);
+                box-shadow: var(--shadow-lg);
+            }
+            .nav-links.active { display: flex; }
+            .nav-links a { padding: 0.75rem 1rem; border-radius: 8px; }
+            .nav-links a:hover { background: var(--bg-secondary); }
+            .menu-toggle { display: flex; }
+            .hero { padding: 7rem 0 4rem; text-align: center; }
+            .hero-content { margin: 0 auto; }
+            .hero-text { margin-left: auto; margin-right: auto; }
+            .hero-buttons { justify-content: center; flex-wrap: wrap; }
+            section { padding: 4rem 0; }
+            .services-grid, .form-row { grid-template-columns: 1fr; }
+            .gallery-grid { grid-template-columns: 1fr 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+            .hero h1 { padding-top: 1rem; }
+        }
+        @media (max-width: 480px) {
+            .container { padding: 0 1.25rem; }
+            .hero h1 { font-size: 2.25rem; }
+            .gallery-grid { grid-template-columns: 1fr; }
+            .gallery-item:first-child { grid-column: span 1; grid-row: span 1; }
+            .hero-image img { height: 350px; }
+            .hero-badge { left: 1rem; right: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="controls">
+        <div class="lang-switcher">
+            <button class="lang-btn" data-lang="es">ES</button>
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="fr">FR</button>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <svg class="sun-icon" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+        </button>
+    </div>
+
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-header">
+                <a href="#" class="logo">
+                    <span class="logo-mark">🎵</span>
+                    <span data-i18n="nav.logo">El Patio</span>
+                </a>
+                <div class="nav-actions">
+                    <div class="lang-switcher-mobile">
+                        <button class="lang-btn-sm" data-lang="es">ES</button>
+                        <button class="lang-btn-sm active" data-lang="en">EN</button>
+                        <button class="lang-btn-sm" data-lang="fr">FR</button>
+                    </div>
+                    <button class="theme-toggle-sm" id="themeToggleMobile" aria-label="Toggle theme">
+                        <svg class="sun-icon-sm" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="moon-icon-sm" viewBox="0 0 24 24">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="active" data-i18n="nav.home">Home</a></li>
+                <li><a href="#equipo" data-i18n="nav.team">Team</a></li>
+                <li><a href="#sonido" data-i18n="nav.sound">Sound</a></li>
+                <li><a href="#servicios" data-i18n="nav.services">Services</a></li>
+                <li><a href="#galeria" data-i18n="nav.gallery">Gallery</a></li>
+                <li><a href="#contacto" class="nav-cta" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="hero-label" data-i18n="hero.label">Costa Rica</span>
+                    <h1 data-i18n="hero.title">Professional Acoustic Music for Your Events</h1>
+                    <p class="hero-text" data-i18n="hero.text">Guitar, Peruvian cajón and harmonic vocals. Three experienced musicians offering quality live music for weddings, restaurants, hotels and corporate events throughout Costa Rica.</p>
+                    <div class="hero-buttons">
+                        <a href="#contacto" class="btn btn-primary" data-i18n="hero.cta1">Request Quote</a>
+                        <a href="#sonido" class="btn btn-outline" data-i18n="hero.cta2">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=800&q=80" alt="El Patio live performance" loading="eager">
+                    <div class="hero-badge">
+                        <div class="hero-badge-icon">🎸</div>
+                        <div class="hero-badge-text">
+                            <strong>3</strong>
+                            <span data-i18n="hero.badge">Professional Musicians</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipo">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label" data-i18n="team.label">The Team</span>
+                <h2 class="section-title" data-i18n="team.title">Meet the Musicians</h2>
+                <p class="section-subtitle" data-i18n="team.subtitle">Three professionals with extensive experience in live music performance.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card reveal">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&q=80" alt="Iván" loading="lazy">
+                        <div class="team-overlay"></div>
+                        <div class="team-info">
+                            <h3 class="team-name">Iván</h3>
+                            <p class="team-role" data-i18n="team.ivan.role">Percussion</p>
+                        </div>
+                    </div>
+                    <div class="team-bio">
+                        <p data-i18n="team.ivan.bio">Specialized percussionist with extensive experience on the Peruvian cajón. Expert in multiple rhythmic styles, providing the solid groove that defines our sound.</p>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80" alt="Alex" loading="lazy">
+                        <div class="team-overlay"></div>
+                        <div class="team-info">
+                            <h3 class="team-name">Alex</h3>
+                            <p class="team-role" data-i18n="team.alex.role">Guitar & Vocals</p>
+                        </div>
+                    </div>
+                    <div class="team-bio">
+                        <p data-i18n="team.alex.bio">Versatile guitarist with mastery of acoustic techniques. Vocalist with strong stage presence, creating genuine emotional connections with audiences.</p>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=600&q=80" alt="Alma" loading="lazy">
+                        <div class="team-overlay"></div>
+                        <div class="team-info">
+                            <h3 class="team-name">Alma</h3>
+                            <p class="team-role" data-i18n="team.alma.role">Percussion & Vocals</p>
+                        </div>
+                    </div>
+                    <div class="team-bio">
+                        <p data-i18n="team.alma.bio">Versatile artist bringing vocal dynamics and unique rhythmic textures. Her musical energy and sensitivity complete the group's distinctive sound.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sonido">
+        <div class="container">
+            <div class="sound-grid">
+                <div class="sound-features reveal">
+                    <div class="sound-header">
+                        <div class="section-header">
+                            <span class="section-label" data-i18n="sound.label">Our Sound</span>
+                            <h2 class="section-title" data-i18n="sound.title">The Acoustic Experience</h2>
+                            <p class="section-subtitle" data-i18n="sound.subtitle">A diverse repertoire from Latin American classics to contemporary compositions.</p>
+                        </div>
+                    </div>
+                    <div class="sound-feature">
+                        <div class="sound-icon">🎸</div>
+                        <div>
+                            <h4 data-i18n="sound.guitar.title">Acoustic Guitar</h4>
+                            <p data-i18n="sound.guitar.desc">Rich, emotional melodies with a blend of classical and modern techniques.</p>
+                        </div>
+                    </div>
+                    <div class="sound-feature">
+                        <div class="sound-icon">🥁</div>
+                        <div>
+                            <h4 data-i18n="sound.cajon.title">Peruvian Cajón</h4>
+                            <p data-i18n="sound.cajon.desc">Ancestral rhythm bringing authentic, deep groove.</p>
+                        </div>
+                    </div>
+                    <div class="sound-feature">
+                        <div class="sound-icon">🎤</div>
+                        <div>
+                            <h4 data-i18n="sound.voices.title">Harmonic Vocals</h4>
+                            <p data-i18n="sound.voices.desc">Three voices intertwining in rich harmonies.</p>
+                        </div>
+                    </div>
+                    <div class="sound-feature">
+                        <div class="sound-icon">🌎</div>
+                        <div>
+                            <h4 data-i18n="sound.repertoire.title">Varied Repertoire</h4>
+                            <p data-i18n="sound.repertoire.desc">From romantic boleros to tropical rhythms.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sound-image reveal">
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&q=80" alt="Acoustic guitar" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label" data-i18n="services.label">Services</span>
+                <h2 class="section-title" data-i18n="services.title">Entertainment for Every Occasion</h2>
+                <p class="section-subtitle" data-i18n="services.subtitle">Professional live music solutions tailored to your specific needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">🍽️</div>
+                    <h3 data-i18n="services.restaurant.title">Restaurants & Bars</h3>
+                    <p data-i18n="services.restaurant.desc">Professional ambient music that complements the dining experience.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">💍</div>
+                    <h3 data-i18n="services.wedding.title">Weddings</h3>
+                    <p data-i18n="services.wedding.desc">Emotional music for ceremonies and receptions.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">🏨</div>
+                    <h3 data-i18n="services.hotel.title">Hotels & Resorts</h3>
+                    <p data-i18n="services.hotel.desc">Premium entertainment for lobbies and private events.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">🎉</div>
+                    <h3 data-i18n="services.private.title">Private Events</h3>
+                    <p data-i18n="services.private.desc">Birthdays, anniversaries and celebrations.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">💼</div>
+                    <h3 data-i18n="services.corporate.title">Corporate Events</h3>
+                    <p data-i18n="services.corporate.desc">Sophisticated ambiance for launches and receptions.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">🎤</div>
+                    <h3 data-i18n="services.custom.title">Custom Shows</h3>
+                    <p data-i18n="services.custom.desc">Tailored musical design based on your needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label" data-i18n="gallery.label">Gallery</span>
+                <h2 class="section-title" data-i18n="gallery.title">Live Performances</h2>
+                <p class="section-subtitle" data-i18n="gallery.subtitle">Highlights from our recent events.</p>
+            </div>
+            <div class="gallery-grid reveal">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=800&q=80" alt="Concert" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=400&q=80" alt="Guitar" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&q=80" alt="Band" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=400&q=80" alt="Cajón" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&q=80" alt="Event" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label" data-i18n="testimonials.label">Testimonials</span>
+                <h2 class="section-title" data-i18n="testimonials.title">What Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <p class="testimonial-text" data-i18n="testimonials.1.text">El Patio was the perfect addition to our wedding. The music created exactly the atmosphere we envisioned.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MR</div>
+                        <div>
+                            <p class="testimonial-name" data-i18n="testimonials.1.name">María & Roberto</p>
+                            <p class="testimonial-role" data-i18n="testimonials.1.role">Wedding in Tamarindo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <p class="testimonial-text" data-i18n="testimonials.2.text">We book El Patio every Friday. Exceptional musical quality and professionalism. Our clients consistently praise the live music.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">CL</div>
+                        <div>
+                            <p class="testimonial-name" data-i18n="testimonials.2.name">Carlos López</p>
+                            <p class="testimonial-role" data-i18n="testimonials.2.role">La Mar Restaurant</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <p class="testimonial-text" data-i18n="testimonials.3.text">For our corporate event we needed something special. El Patio exceeded expectations with an elegant, professional repertoire.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AS</div>
+                        <div>
+                            <p class="testimonial-name" data-i18n="testimonials.3.name">Ana Sánchez</p>
+                            <p class="testimonial-role" data-i18n="testimonials.3.role">Nayara Hotels</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section reveal">
+        <div class="container">
+            <h2 data-i18n="cta.title">Ready to Elevate Your Event?</h2>
+            <p data-i18n="cta.text">Contact us today to discuss your project and receive a customized quote.</p>
+            <a href="#contacto" class="btn btn-primary" data-i18n="cta.button">Get in Touch</a>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label" data-i18n="contact.label">Contact</span>
+                <h2 class="section-title" data-i18n="contact.title">Let's Discuss Your Event</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">Fill out the form and we'll respond within 24 hours.</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form reveal" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre" data-i18n="form.name">Full Name</label>
+                            <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-i18n="form.email">Email</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefono" data-i18n="form.phone">Phone</label>
+                            <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+                        </div>
+                        <div class="form-group">
+                            <label for="tipo" data-i18n="form.eventType">Event Type</label>
+                            <select id="tipo" name="tipo">
+                                <option value="" data-i18n="form.select">Select...</option>
+                                <option value="boda" data-i18n="form.wedding">Wedding</option>
+                                <option value="restaurante" data-i18n="form.restaurant">Restaurant / Bar</option>
+                                <option value="corporativo" data-i18n="form.corporate">Corporate Event</option>
+                                <option value="privado" data-i18n="form.private">Private Event</option>
+                                <option value="hotel" data-i18n="form.hotel">Hotel / Resort</option>
+                                <option value="otro" data-i18n="form.other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fecha" data-i18n="form.date">Event Date</label>
+                            <input type="date" id="fecha" name="fecha" autocomplete="off">
+                        </div>
+                        <div class="form-group">
+                            <label for="ubicacion" data-i18n="form.location">Location</label>
+                            <input type="text" id="ubicacion" name="ubicacion" autocomplete="address-level2">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje" data-i18n="form.message">Message</label>
+                        <textarea id="mensaje" name="mensaje"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;" data-i18n="form.submit">Send Request</button>
+                </form>
+                <div class="contact-info reveal">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <div>
+                            <h4 data-i18n="contact.email">Email</h4>
+                            <a href="mailto:contacto@elpatio.cr">contacto@elpatio.cr</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <div>
+                            <h4 data-i18n="contact.phone">Phone / WhatsApp</h4>
+                            <a href="tel:+50687654321">+506 8765 4321</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4 data-i18n="form.location">Location</h4>
+                            <p data-i18n="contact.locationText">Nuevo Arenal, Guanacaste<br>Costa Rica</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🕐</div>
+                        <div>
+                            <h4 data-i18n="contact.hours">Business Hours</h4>
+                            <p data-i18n="contact.hoursText">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-mark">🎵</span>
+                        <span data-i18n="nav.logo">El Patio</span>
+                    </a>
+                    <p data-i18n="footer.description">Professional acoustic music trio in Costa Rica. Experienced musicians providing quality live entertainment for weddings, restaurants, hotels and corporate events.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.navigation">Navigation</h4>
+                    <ul>
+                        <li><a href="#inicio" data-i18n="nav.home">Home</a></li>
+                        <li><a href="#equipo" data-i18n="nav.team">Team</a></li>
+                        <li><a href="#sonido" data-i18n="nav.sound">Sound</a></li>
+                        <li><a href="#servicios" data-i18n="nav.services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.services">Services</h4>
+                    <ul>
+                        <li><a href="#servicios" data-i18n="services.wedding.title">Weddings</a></li>
+                        <li><a href="#servicios" data-i18n="services.restaurant.title">Restaurants</a></li>
+                        <li><a href="#servicios" data-i18n="services.corporate.title">Corporate</a></li>
+                        <li><a href="#servicios" data-i18n="services.private.title">Private Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul>
+                        <li><a href="mailto:contacto@elpatio.cr">contacto@elpatio.cr</a></li>
+                        <li><a href="tel:+50687654321">+506 8765 4321</a></li>
+                        <li><a href="#" data-i18n="contact.whatsapp">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 <span data-i18n="nav.logo">El Patio</span>. <span data-i18n="footer.rights">All rights reserved.</span></p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="YouTube">YT</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <main id="main" class="sr-only" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+        <a href="#contacto">Skip to main content</a>
+    </main>
+
+    <script>
+        const translations = {
+            es: {
+                'nav.logo': 'El Patio', 'nav.home': 'Inicio', 'nav.team': 'Equipo', 'nav.sound': 'Sonido',
+                'nav.services': 'Servicios', 'nav.gallery': 'Galería', 'nav.contact': 'Contactar',
+                'hero.label': 'Costa Rica', 'hero.title': 'Música Acústica Profesional para Tus Eventos',
+                'hero.text': 'Guitarra, cajón peruano y voces armónicas. Tres músicos profesionales ofreciendo música en vivo de calidad para bodas, restaurantes, hoteles y eventos corporativos en Costa Rica.',
+                'hero.cta1': 'Solicitar Cotización', 'hero.cta2': 'Más Información', 'hero.badge': 'Músicos Profesionales',
+                'team.label': 'El Equipo', 'team.title': 'Conoce a los Músicos',
+                'team.subtitle': 'Tres profesionales con amplia experiencia en presentaciones de música en vivo.',
+                'team.ivan.role': 'Percusión',
+                'team.ivan.bio': 'Percusionista especializado con amplia experiencia en el cajón peruano. Experto en múltiples estilos rítmicos, aportando el groove sólido que define nuestro sonido.',
+                'team.alex.role': 'Guitarra & Voz',
+                'team.alex.bio': 'Guitarrista versátil con dominio de técnicas acústicas. Vocalista con presencia escénica fuerte, creando conexiones emocionales genuinas con el público.',
+                'team.alma.role': 'Percusión & Voz',
+                'team.alma.bio': 'Artista versátil que aporta dinámicas vocales y texturas rítmicas únicas. Su energía musical y sensibilidad completan el sonido distintivo del grupo.',
+                'sound.label': 'Nuestro Sonido', 'sound.title': 'La Experiencia Acústica',
+                'sound.subtitle': 'Repertorio diverso desde clásicos latinoamericanos hasta composiciones contemporáneas.',
+                'sound.guitar.title': 'Guitarra Acústica', 'sound.guitar.desc': 'Melodías ricas y emotivas con mezcla de técnicas clásicas y modernas.',
+                'sound.cajon.title': 'Cajón Peruano', 'sound.cajon.desc': 'Ritmo ancestral que aporta groove auténtico y profundo.',
+                'sound.voices.title': 'Voces Armónicas', 'sound.voices.desc': 'Tres voces que se entrelazan en armonías ricas.',
+                'sound.repertoire.title': 'Repertorio Variado', 'sound.repertoire.desc': 'Desde boleros románticos hasta ritmos tropicales.',
+                'services.label': 'Servicios', 'services.title': 'Entretenimiento para Cada Ocasión',
+                'services.subtitle': 'Soluciones de música en vivo profesionales adaptadas a tus necesidades específicas.',
+                'services.restaurant.title': 'Restaurantes y Bares', 'services.restaurant.desc': 'Música ambiental profesional que complementa la experiencia gastronómica.',
+                'services.wedding.title': 'Bodas', 'services.wedding.desc': 'Música emotiva para ceremonias y recepciones.',
+                'services.hotel.title': 'Hoteles y Resorts', 'services.hotel.desc': 'Entretenimiento premium para lobbies y eventos privados.',
+                'services.private.title': 'Eventos Privados', 'services.private.desc': 'Cumpleaños, aniversarios y celebraciones.',
+                'services.corporate.title': 'Eventos Corporativos', 'services.corporate.desc': 'Ambientación sofisticada para lanzamientos y recepciones.',
+                'services.custom.title': 'Shows Personalizados', 'services.custom.desc': 'Diseño musical a medida basado en tus necesidades.',
+                'gallery.label': 'Galería', 'gallery.title': 'Presentaciones en Vivo',
+                'gallery.subtitle': 'Destacados de nuestros eventos recientes.',
+                'testimonials.label': 'Testimonios', 'testimonials.title': 'Lo que Dicen Nuestros Clientes',
+                'testimonials.1.text': 'El Patio fue el complemento perfecto para nuestra boda. La música creó exactamente la atmósfera que imaginamos.',
+                'testimonials.1.name': 'María y Roberto', 'testimonials.1.role': 'Boda en Tamarindo',
+                'testimonials.2.text': 'Contratamos a El Patio todos los viernes. Calidad musical excepcional. Nuestros clientes siempre elogian la música en vivo.',
+                'testimonials.2.name': 'Carlos López', 'testimonials.2.role': 'Restaurante La Mar',
+                'testimonials.3.text': 'Para nuestro evento corporativo necesitábamos algo especial. El Patio superó expectativas con un repertorio elegante.',
+                'testimonials.3.name': 'Ana Sánchez', 'testimonials.3.role': 'Nayara Hotels',
+                'cta.title': '¿Listo para Elevar tu Evento?', 'cta.text': 'Contáctanos hoy para discutir tu proyecto y recibir una cotización personalizada.', 'cta.button': 'Ponerse en Contacto',
+                'contact.label': 'Contacto', 'contact.title': 'Discutamos tu Evento',
+                'contact.subtitle': 'Completa el formulario y responderemos en 24 horas.',
+                'contact.email': 'Correo Electrónico', 'contact.phone': 'Teléfono / WhatsApp',
+                'contact.locationText': 'Nuevo Arenal, Guanacaste<br>Costa Rica',
+                'contact.hours': 'Horario de Atención', 'contact.hoursText': 'Lun - Sáb: 9:00 AM - 6:00 PM',
+                'contact.whatsapp': 'WhatsApp',
+                'form.name': 'Nombre Completo', 'form.email': 'Correo Electrónico', 'form.phone': 'Teléfono',
+                'form.eventType': 'Tipo de Evento', 'form.select': 'Seleccionar...',
+                'form.wedding': 'Boda', 'form.restaurant': 'Restaurante / Bar', 'form.corporate': 'Evento Corporativo',
+                'form.private': 'Evento Privado', 'form.hotel': 'Hotel / Resort', 'form.other': 'Otro',
+                'form.date': 'Fecha del Evento', 'form.location': 'Ubicación', 'form.message': 'Mensaje', 'form.submit': 'Enviar Solicitud',
+                'footer.description': 'Trío profesional de música acústica en Costa Rica. Músicos experimentados para bodas, restaurantes, hoteles y eventos corporativos.',
+                'footer.navigation': 'Navegación', 'footer.services': 'Servicios', 'footer.contact': 'Contacto',
+                'footer.rights': 'Todos los derechos reservados.',
+                'modal.title': '¡Solicitud Enviada!', 'modal.msg': 'Gracias {n}. Responderemos en menos de 24 horas.', 'modal.btn': 'Entendido'
+            },
+            en: {
+                'nav.logo': 'El Patio', 'nav.home': 'Home', 'nav.team': 'Team', 'nav.sound': 'Sound',
+                'nav.services': 'Services', 'nav.gallery': 'Gallery', 'nav.contact': 'Contact',
+                'hero.label': 'Costa Rica', 'hero.title': 'Professional Acoustic Music for Your Events',
+                'hero.text': 'Guitar, Peruvian cajón and harmonic vocals. Three experienced musicians offering quality live music for weddings, restaurants, hotels and corporate events throughout Costa Rica.',
+                'hero.cta1': 'Request Quote', 'hero.cta2': 'Learn More', 'hero.badge': 'Professional Musicians',
+                'team.label': 'The Team', 'team.title': 'Meet the Musicians',
+                'team.subtitle': 'Three professionals with extensive experience in live music performance.',
+                'team.ivan.role': 'Percussion',
+                'team.ivan.bio': 'Specialized percussionist with extensive experience on the Peruvian cajón. Expert in multiple rhythmic styles, providing the solid groove that defines our sound.',
+                'team.alex.role': 'Guitar & Vocals',
+                'team.alex.bio': 'Versatile guitarist with mastery of acoustic techniques. Vocalist with strong stage presence, creating genuine emotional connections with audiences.',
+                'team.alma.role': 'Percussion & Vocals',
+                'team.alma.bio': 'Versatile artist bringing vocal dynamics and unique rhythmic textures. Her musical energy and sensitivity complete the group\'s distinctive sound.',
+                'sound.label': 'Our Sound', 'sound.title': 'The Acoustic Experience',
+                'sound.subtitle': 'A diverse repertoire from Latin American classics to contemporary compositions.',
+                'sound.guitar.title': 'Acoustic Guitar', 'sound.guitar.desc': 'Rich, emotional melodies with a blend of classical and modern techniques.',
+                'sound.cajon.title': 'Peruvian Cajón', 'sound.cajon.desc': 'Ancestral rhythm bringing authentic, deep groove.',
+                'sound.voices.title': 'Harmonic Vocals', 'sound.voices.desc': 'Three voices intertwining in rich harmonies.',
+                'sound.repertoire.title': 'Varied Repertoire', 'sound.repertoire.desc': 'From romantic boleros to tropical rhythms.',
+                'services.label': 'Services', 'services.title': 'Entertainment for Every Occasion',
+                'services.subtitle': 'Professional live music solutions tailored to your specific needs.',
+                'services.restaurant.title': 'Restaurants & Bars', 'services.restaurant.desc': 'Professional ambient music that complements the dining experience.',
+                'services.wedding.title': 'Weddings', 'services.wedding.desc': 'Emotional music for ceremonies and receptions.',
+                'services.hotel.title': 'Hotels & Resorts', 'services.hotel.desc': 'Premium entertainment for lobbies and private events.',
+                'services.private.title': 'Private Events', 'services.private.desc': 'Birthdays, anniversaries and celebrations.',
+                'services.corporate.title': 'Corporate Events', 'services.corporate.desc': 'Sophisticated ambiance for launches and receptions.',
+                'services.custom.title': 'Custom Shows', 'services.custom.desc': 'Tailored musical design based on your needs.',
+                'gallery.label': 'Gallery', 'gallery.title': 'Live Performances',
+                'gallery.subtitle': 'Highlights from our recent events.',
+                'testimonials.label': 'Testimonials', 'testimonials.title': 'What Clients Say',
+                'testimonials.1.text': 'El Patio was the perfect addition to our wedding. The music created exactly the atmosphere we envisioned.',
+                'testimonials.1.name': 'María & Roberto', 'testimonials.1.role': 'Wedding in Tamarindo',
+                'testimonials.2.text': 'We book El Patio every Friday. Exceptional musical quality and professionalism. Our clients consistently praise the live music.',
+                'testimonials.2.name': 'Carlos López', 'testimonials.2.role': 'La Mar Restaurant',
+                'testimonials.3.text': 'For our corporate event we needed something special. El Patio exceeded expectations with an elegant, professional repertoire.',
+                'testimonials.3.name': 'Ana Sánchez', 'testimonials.3.role': 'Nayara Hotels',
+                'cta.title': 'Ready to Elevate Your Event?', 'cta.text': 'Contact us today to discuss your project and receive a customized quote.', 'cta.button': 'Get in Touch',
+                'contact.label': 'Contact', 'contact.title': "Let's Discuss Your Event",
+                'contact.subtitle': 'Fill out the form and we\'ll respond within 24 hours.',
+                'contact.email': 'Email', 'contact.phone': 'Phone / WhatsApp',
+                'contact.locationText': 'Nuevo Arenal, Guanacaste<br>Costa Rica',
+                'contact.hours': 'Business Hours', 'contact.hoursText': 'Mon - Sat: 9:00 AM - 6:00 PM',
+                'contact.whatsapp': 'WhatsApp',
+                'form.name': 'Full Name', 'form.email': 'Email', 'form.phone': 'Phone',
+                'form.eventType': 'Event Type', 'form.select': 'Select...',
+                'form.wedding': 'Wedding', 'form.restaurant': 'Restaurant / Bar', 'form.corporate': 'Corporate Event',
+                'form.private': 'Private Event', 'form.hotel': 'Hotel / Resort', 'form.other': 'Other',
+                'form.date': 'Event Date', 'form.location': 'Location', 'form.message': 'Message', 'form.submit': 'Send Request',
+                'footer.description': 'Professional acoustic music trio in Costa Rica. Experienced musicians providing quality live entertainment for weddings, restaurants, hotels and corporate events.',
+                'footer.navigation': 'Navigation', 'footer.services': 'Services', 'footer.contact': 'Contact',
+                'footer.rights': 'All rights reserved.',
+                'modal.title': 'Request Sent!', 'modal.msg': 'Thank you {n}. We\'ll respond within 24 hours.', 'modal.btn': 'Got it'
+            },
+            fr: {
+                'nav.logo': 'El Patio', 'nav.home': 'Accueil', 'nav.team': 'Équipe', 'nav.sound': 'Son',
+                'nav.services': 'Services', 'nav.gallery': 'Galerie', 'nav.contact': 'Contact',
+                'hero.label': 'Costa Rica', 'hero.title': 'Musique Acoustique Professionnelle pour Vos Événements',
+                'hero.text': 'Guitare, cajón péruvien et voix harmoniques. Trois musiciens expérimentés offrant de la musique live de qualité pour mariages, restaurants, hôtels et événements au Costa Rica.',
+                'hero.cta1': 'Demander un Devis', 'hero.cta2': 'En Savoir Plus', 'hero.badge': 'Musiciens Professionnels',
+                'team.label': "L'Équipe", 'team.title': 'Rencontrez les Musiciens',
+                'team.subtitle': 'Trois professionnels avec une vaste expérience dans les performances de musique live.',
+                'team.ivan.role': 'Percussion',
+                'team.ivan.bio': 'Percussionniste spécialisé avec une grande expérience du cajón péruvien. Expert dans plusieurs styles rythmiques.',
+                'team.alex.role': 'Guitare & Voix',
+                'team.alex.bio': 'Guitariste polyvalent maîtrisant les techniques acoustiques. Vocaliste avec une forte présence scénique.',
+                'team.alma.role': 'Percussion & Voix',
+                'team.alma.bio': 'Artiste polyvalente apportant dynamiques vocales et textures rythmiques uniques.',
+                'sound.label': 'Notre Son', 'sound.title': "L'Expérience Acoustique",
+                'sound.subtitle': 'Un répertoire diversifié des classiques latino-américains aux compositions contemporaines.',
+                'sound.guitar.title': 'Guitare Acoustique', 'sound.guitar.desc': 'Mélodies riches et émotionnelles mêlant techniques classiques et modernes.',
+                'sound.cajon.title': 'Cajón Péruvien', 'sound.cajon.desc': 'Rythme ancestral apportant un groove authentique et profond.',
+                'sound.voices.title': 'Voix Harmoniques', 'sound.voices.desc': 'Trois voix s\'entrelacent dans des harmonies riches.',
+                'sound.repertoire.title': 'Répertoire Varié', 'sound.repertoire.desc': 'Des boléros romantiques aux rythmes tropicaux.',
+                'services.label': 'Services', 'services.title': 'Divertissement pour Chaque Occasion',
+                'services.subtitle': 'Solutions de musique live professionnelles adaptées à vos besoins.',
+                'services.restaurant.title': 'Restaurants et Bars', 'services.restaurant.desc': 'Musique ambiante professionnelle qui complète l\'expérience gastronomique.',
+                'services.wedding.title': 'Mariages', 'services.wedding.desc': 'Musique émouvante pour cérémonies et réceptions.',
+                'services.hotel.title': 'Hôtels et Resorts', 'services.hotel.desc': 'Divertissement premium pour lobbies et événements privés.',
+                'services.private.title': 'Événements Privés', 'services.private.desc': 'Anniversaires et célébrations.',
+                'services.corporate.title': "Événements d'Entreprise", 'services.corporate.desc': 'Ambiance sophistiquée pour lancements et réceptions.',
+                'services.custom.title': 'Spectacles Sur Mesure', 'services.custom.desc': 'Conception musicale adaptée à vos besoins.',
+                'gallery.label': 'Galerie', 'gallery.title': 'Performances en Direct',
+                'gallery.subtitle': "Temps forts de nos événements récents.",
+                'testimonials.label': 'Témoignages', 'testimonials.title': 'Ce que Disent les Clients',
+                'testimonials.1.text': "El Patio était le complément parfait de notre mariage. La musique a créé exactement l'atmosphère que nous avions imaginée.",
+                'testimonials.1.name': 'María & Roberto', 'testimonials.1.role': 'Mariage à Tamarindo',
+                'testimonials.2.text': 'Nous réservons El Patio chaque vendredi. Qualité musicale exceptionnelle. Nos clients elogient la musique live.',
+                'testimonials.2.name': 'Carlos López', 'testimonials.2.role': 'Restaurant La Mar',
+                'testimonials.3.text': "Pour notre événement d'entreprise, nous avions besoin de quelque chose de spécial. El Patio a dépassé les attentes.",
+                'testimonials.3.name': 'Ana Sánchez', 'testimonials.3.role': 'Nayara Hotels',
+                'cta.title': 'Prêt à Sublimer Votre Événement?', 'cta.text': 'Contactez-nous aujourd\'hui pour discuter de votre projet.', 'cta.button': 'Nous Contacter',
+                'contact.label': 'Contact', 'contact.title': 'Discutons de Votre Événement',
+                'contact.subtitle': 'Remplissez le formulaire et nous répondrons sous 24 heures.',
+                'contact.email': 'Email', 'contact.phone': 'Téléphone / WhatsApp',
+                'contact.locationText': 'Nuevo Arenal, Guanacaste<br>Costa Rica',
+                'contact.hours': 'Horaires', 'contact.hoursText': 'Lun - Sam: 9h00 - 18h00',
+                'contact.whatsapp': 'WhatsApp',
+                'form.name': 'Nom Complet', 'form.email': 'Email', 'form.phone': 'Téléphone',
+                'form.eventType': "Type d'Événement", 'form.select': 'Sélectionner...',
+                'form.wedding': 'Mariage', 'form.restaurant': 'Restaurant / Bar', 'form.corporate': "Événement d'Entreprise",
+                'form.private': 'Événement Privé', 'form.hotel': 'Hôtel / Resort', 'form.other': 'Autre',
+                'form.date': "Date de l'Événement", 'form.location': 'Lieu', 'form.message': 'Message', 'form.submit': 'Envoyer la Demande',
+                'footer.description': 'Trio professionnel de musique acoustique au Costa Rica. Musiciens expérimentés pour mariages, restaurants, hôtels et événements.',
+                'footer.navigation': 'Navigation', 'footer.services': 'Services', 'footer.contact': 'Contact',
+                'footer.rights': 'Tous droits réservés.',
+                'modal.title': 'Demande Envoyée!', 'modal.msg': 'Merci {n}. Nous répondrons sous 24 heures.', 'modal.btn': 'Compris'
+            }
+        };
+
+        let currentLang = localStorage.getItem('lang') || 'en';
+        
+        function setLanguage(lang) {
+            currentLang = lang;
+            localStorage.setItem('lang', lang);
+            document.documentElement.lang = lang;
+            
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+            
+            document.querySelectorAll('.lang-btn, .lang-btn-sm').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+        }
+
+        document.querySelectorAll('.lang-btn, .lang-btn-sm').forEach(btn => {
+            btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+        });
+
+        setLanguage(currentLang);
+
+        // Theme Toggle
+        const html = document.documentElement;
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        html.setAttribute('data-theme', savedTheme);
+
+        function toggleTheme() {
+            const newTheme = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+
+        document.getElementById('themeToggle')?.addEventListener('click', toggleTheme);
+        document.getElementById('themeToggleMobile')?.addEventListener('click', toggleTheme);
+
+        // Navigation
+        const navbar = document.getElementById('navbar');
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+
+            let current = '';
+            document.querySelectorAll('section[id]').forEach(section => {
+                if (window.scrollY >= section.offsetTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+            });
+        });
+
+        menuToggle.addEventListener('click', () => navLinks.classList.toggle('active'));
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('active'));
+        });
+
+        // Scroll Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Form Submission
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const data = Object.fromEntries(new FormData(e.target));
+            
+            const modal = document.createElement('div');
+            modal.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.5);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;z-index:9999;animation:fadeIn 0.3s';
+            
+            modal.innerHTML = `
+                <div style="background:var(--bg-card);padding:2.5rem;border-radius:16px;max-width:400px;text-align:center;margin:1rem;animation:slideUp 0.4s">
+                    <div style="font-size:3rem;margin-bottom:1rem">🎵</div>
+                    <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;margin-bottom:0.75rem">${translations[currentLang]['modal.title']}</h3>
+                    <p style="color:var(--text-secondary);margin-bottom:1.5rem">${translations[currentLang]['modal.msg'].replace('{n}', data.nombre || '')}</p>
+                    <button onclick="this.closest('div').parentElement.remove()" style="background:var(--text-primary);color:var(--bg-primary);border:none;padding:0.9rem 2rem;border-radius:8px;font-weight:600;cursor:pointer;font-family:inherit">${translations[currentLang]['modal.btn']}</button>
+                </div>
+            `;
+            
+            document.body.appendChild(modal);
+            modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
+            e.target.reset();
+        });
+
+        const style = document.createElement('style');
+        style.textContent = '@keyframes fadeIn{from{opacity:0}}@keyframes slideUp{from{opacity:0;transform:translateY(20px)}}';
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
